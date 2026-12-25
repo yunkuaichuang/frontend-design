@@ -17,3 +17,7 @@ Design a landing page for a neighbourhood bakery; first propose palette, type an
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=frontend-design).
